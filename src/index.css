@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Be+Vietnam+Pro:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #ba0028;
+  --color-primary-container: #ff7577;
+  --color-primary-dim: #a30021;
+  
+  --color-secondary: #5c5b5b;
+  --color-secondary-container: #e4e2e1;
+  
+  --color-tertiary: #7144aa;
+  --color-tertiary-container: #c89dff;
+  --color-tertiary-dim: #65379d;
+
+  --color-background: #f6f6f6;
+  --color-surface: #f6f6f6;
+  --color-surface-container: #e7e8e8;
+  --color-surface-container-low: #f0f1f1;
+  --color-surface-container-high: #e1e3e3;
+  --color-surface-container-highest: #dbdddd;
+  --color-surface-container-lowest: #ffffff;
+
+  --color-on-surface: #2d2f2f;
+  --color-on-surface-variant: #5a5c5c;
+  --color-on-primary: #ffefee;
+  --color-on-tertiary: #faefff;
+  
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary;
+  }
+}
+
+@layer components {
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-xl;
+  }
+  
+  .glass-sidebar {
+    @apply bg-zinc-50/70 backdrop-blur-2xl border-l border-zinc-200/20;
+  }
+
+  .primary-gradient {
+    @apply bg-linear-to-br from-primary to-primary-container;
+  }
+
+  .tertiary-gradient {
+    @apply bg-linear-to-br from-tertiary to-tertiary-dim;
+  }
+
+  .whisper-shadow {
+    box-shadow: 0 40px 40px 0 rgba(45, 47, 47, 0.04);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

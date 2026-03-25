@@ -1,0 +1,7 @@
+{
+  "name": "The Pulse",
+  "description": "A digital editorial social platform for sharing high-end creative insights and inspiration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
